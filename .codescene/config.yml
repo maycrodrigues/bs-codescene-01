@@ -1,0 +1,15 @@
+version: 1
+filters:
+  include:
+    - '**/*.brs'
+    - '**/*.xml'
+analysis:
+  languages:
+    - brightscript
+  metrics:
+    codeHealth:
+      thresholds:
+        complexity: 10
+        duplication: 20
+  behavioral:
+    enabled: true
